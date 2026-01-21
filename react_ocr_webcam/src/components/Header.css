@@ -1,0 +1,51 @@
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  height: 70px;
+  padding: 0 30px;
+
+  background: linear-gradient(90deg, #0f2027, #203a43, #2c5364);
+  color: #fff;
+
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+/* LEFT */
+.header-left {
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
+
+/* CENTER */
+.header-center {
+  font-size: 20px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+/* RIGHT */
+.header-right {
+  display: flex;
+  align-items: center;
+}
+
+.btn-download {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+
+  background-color: #00c853;
+  color: white;
+
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-download:hover {
+  background-color: #00a846;
+  transform: scale(1.05);
+}
